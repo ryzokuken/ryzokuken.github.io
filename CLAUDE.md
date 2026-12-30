@@ -36,6 +36,10 @@ This repo commits to `main`; `pnpm validate` gates the deploy. Hooks come from `
 
 - **date**: The publication date as `YYYY-MM-DD`, set by hand and left alone on later edits. Never `Last Modified` or a missing date: CI resolves both to the day of the deploy. `test/posts.test.js` enforces this.
 
+### `src/projects.md`
+
+- Every claim should be publicly verifiable. Link the source on the page where it helps the reader, and record it in `docs/project-sources.md` either way.
+
 ## Website design guidelines
 
 `DESIGN.md` is the authority for visual decisions, including responsive behavior and dark mode. Mind its Understatement Rule: the site never names or labels itself as a spec. Domain terms live in `CONTEXT.md`.

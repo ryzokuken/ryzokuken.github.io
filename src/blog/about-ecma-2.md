@@ -1,6 +1,6 @@
 ---
 title: What even is Ecma? (Part 2)
-date: Last Modified
+date: 2026-06-15
 tags:
   - post
   - igalia

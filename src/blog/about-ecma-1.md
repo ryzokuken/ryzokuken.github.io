@@ -1,6 +1,6 @@
 ---
 title: What even is Ecma? (Part 1)
-date: Last Modified
+date: 2026-05-01
 mermaid: true
 tags:
   - post

@@ -19,7 +19,7 @@ A presentation given, or scheduled to be given, at a named event.
 _Avoid_: Session, presentation
 
 **Upcoming talk**:
-A talk that has not taken place yet.
+A talk whose month has not ended yet, unless it is undelivered.
 _Avoid_: Scheduled talk, future talk
 
 **Recorded talk**:
@@ -27,7 +27,7 @@ A delivered talk with a video recording. Audio-only recordings and slide decks d
 _Avoid_: Video talk
 
 **Undelivered talk**:
-A talk that was accepted but did not take place, for any reason.
+A talk that was accepted but that Ujjwal did not give, for any reason, including when someone else gave it.
 _Avoid_: Cancelled talk
 
 **Podcast appearance**:

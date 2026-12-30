@@ -1,22 +1,19 @@
 {%- for year_data in talks -%}
-{%- assign year_has_past = false -%}
-{%- for talk in year_data.talks -%}{%- unless talk.upcoming -%}{%- assign year_has_past = true -%}{%- endunless -%}{%- endfor -%}
-{%- if year_has_past %}
+{%- assign year_past = year_data.talks | pastTalks %}
+<section data-year="{{ year_data.year }}" aria-labelledby="{{ year_data.year }}"{% if year_past.size == 0 %} hidden{% endif %}>
 <h3 id="{{ year_data.year }}">{{ year_data.year }}</h3>
 
 {% include "talks-table.liquid", labelledby: year_data.year %}
-{%- for talk in year_data.talks -%}
-{%- unless talk.upcoming -%}
+{%- assign year_cancelled = false -%}
+{%- for talk in year_past -%}
+{%- if talk.title contains "*" -%}{%- assign year_cancelled = true -%}{%- endif -%}
 {%- include "talk-row.liquid" -%}
-{%- endunless -%}
 {%- endfor %}
   </tbody>
 </table>
-{%- assign year_cancelled = false -%}
-{%- for talk in year_data.talks -%}{%- if talk.title contains "*" -%}{%- assign year_cancelled = true -%}{%- endif -%}{%- endfor -%}
 {%- if year_cancelled %}
-<p class="table-note"><span class="table-mark">*</span> Not delivered: the talk was accepted but did not take place.</p>
+<p class="table-note"><span class="table-mark">*</span> Not delivered: the talk was accepted but I did not give it.</p>
 {%- endif %}
 </div>
-{%- endif %}
+</section>
 {%- endfor %}

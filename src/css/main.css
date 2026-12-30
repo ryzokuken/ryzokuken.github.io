@@ -195,6 +195,11 @@ img {
   }
 }
 
+/* Outranks the display values set on rows and records. */
+[hidden] {
+  display: none !important;
+}
+
 .skip-link {
   position: absolute;
   top: -100%;

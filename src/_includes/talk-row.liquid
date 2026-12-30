@@ -1,5 +1,5 @@
-<tr{% if upcoming %} data-talk-month="{{ talk.date | monthKey }}"{% endif %}>
-  <td class="cell-date">{{ talk.date }}</td>
+<tr{% if upcoming %} data-talk-month="{{ talk.date }}"{% endif %}>
+  <td class="cell-date">{{ talk.date | formatMonth }}</td>
   <td><span class="talk-title">{% if talk.title contains "*" %}{% assign title_length = talk.title.size | minus: 2 %}{{ talk.title | slice: 0, title_length }}<sup class="table-mark" title="Not delivered">*</sup>{% else %}{{ talk.title }}{% endif %}</span> <span class="talk-event">{{ talk.event }}</span></td>
   <td class="cell-place">{{ talk.flag }} {{ talk.location }}</td>
   <td class="cell-links">

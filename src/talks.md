@@ -47,7 +47,7 @@ clause: 2
 {%- for talk in delivered_talks -%}
 {%- if talk.links.video %}
     <tr>
-      <td class="cell-date">{{ talk.date }}</td>
+      <td class="cell-date">{{ talk.date | formatMonth }}</td>
       <td><a class="talk-title" href="{{ talk.links.video }}">{{ talk.title }}</a> <span class="talk-event">{{ talk.event }}</span></td>
       <td class="cell-place">{{ talk.flag }} {{ talk.location }}</td>
     </tr>
@@ -82,7 +82,7 @@ clause: 2
   <tbody>
 {%- for podcast in podcasts reversed %}
     <tr>
-      <td class="cell-date">{{ podcast.date }}</td>
+      <td class="cell-date">{{ podcast.date | formatMonth }}</td>
       <td><a class="talk-title" href="{{ podcast.url }}">{{ podcast.title }}</a></td>
       <td>{{ podcast.show }}</td>
     </tr>

@@ -5,7 +5,15 @@
   <td class="cell-links">
     {%- if talk.links.size > 0 %}
     <ul class="link-list">
-      {%- for link in talk.links %}<li><a href="{{ link[1] }}">{{ link[0] }}</a></li>{% endfor -%}
+      {%- for link in talk.links %}
+      {%- case link[0] %}
+        {%- when "conf", "event" %}{% assign label = "Event page" %}
+        {%- when "meetup" %}{% assign label = "Meetup page" %}
+        {%- when "slides" %}{% assign label = "Slides" %}
+        {%- when "video" %}{% assign label = "Video" %}
+      {%- endcase %}
+      <li><a href="{{ link[1] }}">{{ label }}<span class="visually-hidden">: {{ talk.title | strip_html | remove: "\*" }}, {{ talk.event }}</span></a></li>
+      {%- endfor %}
     </ul>
     {%- endif %}
   </td>

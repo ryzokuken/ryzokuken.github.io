@@ -1,6 +1,7 @@
 import pluginMermaid from "@kevingimbel/eleventy-plugin-mermaid";
 
 import { numberClauses } from "./lib/clauses.js";
+import { allTalks, deliveredTalks, monthKey, pastTalks, upcomingTalks } from "./lib/talks.js";
 
 const FONTS = {
   "public-sans": ["public-sans-latin-wght-normal", "public-sans-latin-ext-wght-normal"],
@@ -44,6 +45,11 @@ export default function (eleventyConfig) {
       (now.getFullYear() - then.getFullYear()) * 12 + (now.getMonth() - then.getMonth());
     return months >= 0 && months < 6;
   });
+  eleventyConfig.addFilter("monthKey", monthKey);
+  eleventyConfig.addFilter("allTalks", allTalks);
+  for (const [name, select] of Object.entries({ upcomingTalks, pastTalks, deliveredTalks })) {
+    eleventyConfig.addFilter(name, (talks) => select(talks, new Date()));
+  }
   eleventyConfig.ignores.add("src/temporal-2020-04/README.md");
   eleventyConfig.addPassthroughCopy("src/CNAME");
   for (const [family, files] of Object.entries(FONTS)) {

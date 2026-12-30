@@ -3,12 +3,11 @@
     "year": "2026",
     "talks": [
       {
-        "title": "Decentralizing the company, not just the protocol",
+        "title": "Decentralizing the company, not just the protocol\\*",
         "event": "MozFest",
         "location": "Barcelona, ES",
         "flag": "🇪🇸",
         "date": "Oct 2026",
-        "upcoming": true,
         "links": {
           "conf": "https://www.mozillafestival.org/"
         }
@@ -86,16 +85,6 @@
     "year": "2024",
     "talks": [
       {
-        "title": "Nobody asks \"How is JavaScript?\"",
-        "event": "Armada JS",
-        "location": "Novi Sad, RS",
-        "flag": "🇷🇸",
-        "date": "Dec 2024",
-        "links": {
-          "conf": "https://armada-js.com/"
-        }
-      },
-      {
         "title": "Standardization (talk + panel)",
         "event": "Future Frontend",
         "location": "Helsinki, FI",
@@ -104,6 +93,16 @@
         "links": {
           "conf": "https://futurefrontend.com/2024/schedule/#standardization",
           "video": "https://www.youtube.com/watch?v=ZTqNKLZ2vPg"
+        }
+      },
+      {
+        "title": "Nobody asks \"How is JavaScript?\"",
+        "event": "Armada JS",
+        "location": "Novi Sad, RS",
+        "flag": "🇷🇸",
+        "date": "Dec 2024",
+        "links": {
+          "conf": "https://armada-js.com/"
         }
       }
     ]
@@ -116,7 +115,7 @@
         "event": "BeJS",
         "location": "Brussels, BE",
         "flag": "🇧🇪",
-        "date": "2023",
+        "date": "May 2023",
         "links": {
           "conf": "https://www.bejs.io/"
         }
@@ -126,17 +125,6 @@
   {
     "year": "2022",
     "talks": [
-      {
-        "title": "Multicore JS",
-        "event": "Nordic.js",
-        "location": "Stockholm, SE",
-        "flag": "🇸🇪",
-        "date": "Oct 2022",
-        "links": {
-          "conf": "https://nordicjs.com/2022",
-          "video": "https://www.youtube.com/watch?v=Xh0mFw0E500"
-        }
-      },
       {
         "title": "Multicore JS",
         "event": "BeJS Conf",
@@ -186,6 +174,17 @@
         "links": {
           "conf": "https://webdirections.org/globalscope/"
         }
+      },
+      {
+        "title": "Multicore JS",
+        "event": "Nordic.js",
+        "location": "Stockholm, SE",
+        "flag": "🇸🇪",
+        "date": "Oct 2022",
+        "links": {
+          "conf": "https://nordicjs.com/2022",
+          "video": "https://www.youtube.com/watch?v=Xh0mFw0E500"
+        }
       }
     ]
   },
@@ -217,7 +216,7 @@
       {
         "title": "JavaScript and TC39: The Final Frontier",
         "event": "RndTechConf",
-        "location": "Rostov-on-Don",
+        "location": "Rostov-on-Don, RU",
         "flag": "🇷🇺",
         "date": "Sep 2021",
         "links": {
@@ -227,7 +226,7 @@
       {
         "title": "TC39 Demystified",
         "event": "Rif",
-        "location": "Voronezh",
+        "location": "Voronezh, RU",
         "flag": "🇷🇺",
         "date": "Sep 2021",
         "links": {
@@ -238,7 +237,7 @@
       {
         "title": "TC39 Demystified",
         "event": "MoscowJS 50",
-        "location": "Moscow",
+        "location": "Moscow, RU",
         "flag": "🇷🇺",
         "date": "Sep 2021",
         "links": {
@@ -279,6 +278,16 @@
       },
       {
         "title": "Multicore JS",
+        "event": "BeJS",
+        "location": "Online",
+        "flag": "🇧🇪",
+        "date": "Oct 2021",
+        "links": {
+          "conf": "https://www.bejs.io/"
+        }
+      },
+      {
+        "title": "Multicore JS",
         "event": "HolyJS",
         "location": "Online",
         "flag": "🇷🇺",
@@ -286,16 +295,6 @@
         "links": {
           "conf": "https://holyjs-moscow.ru/",
           "slides": "https://ryzokuken.dev/slides/2021-11-multicore/"
-        }
-      },
-      {
-        "title": "Multicore JS",
-        "event": "BeJS",
-        "location": "Online",
-        "flag": "🇧🇪",
-        "date": "Oct 2021",
-        "links": {
-          "conf": "https://www.bejs.io/"
         }
       },
       {
@@ -396,7 +395,7 @@
     "year": "2019",
     "talks": [
       {
-        "title": "The _other_ spec",
+        "title": "The <em>other</em> spec",
         "event": "Lectorium POTOK",
         "location": "Novosibirsk, RU",
         "flag": "🇷🇺",
@@ -427,7 +426,7 @@
         }
       },
       {
-        "title": "To `ESM` is human",
+        "title": "To <code>ESM</code> is human",
         "event": "HolyJS",
         "location": "Saint Petersburg, RU",
         "flag": "🇷🇺",
@@ -440,7 +439,7 @@
       {
         "title": "HOWTO: Crypto in Node.js",
         "event": "SingaporeJS",
-        "location": "Singapore",
+        "location": "Singapore, SG",
         "flag": "🇸🇬",
         "date": "Jun 2019",
         "links": {
@@ -448,9 +447,9 @@
         }
       },
       {
-        "title": "The _other_ spec",
+        "title": "The <em>other</em> spec",
         "event": "JSConf Asia",
-        "location": "Singapore",
+        "location": "Singapore, SG",
         "flag": "🇸🇬",
         "date": "Jun 2019",
         "links": {
@@ -469,7 +468,7 @@
         }
       },
       {
-        "title": "To `ESM` is human",
+        "title": "To <code>ESM</code> is human",
         "event": "Node.js Armenia",
         "location": "Yerevan, AM",
         "flag": "🇦🇲",
@@ -479,7 +478,7 @@
         }
       },
       {
-        "title": "To `ESM` is human",
+        "title": "To <code>ESM</code> is human",
         "event": "ArmadaJS",
         "location": "Novi Sad, RS",
         "flag": "🇷🇸",

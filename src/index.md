@@ -28,19 +28,11 @@ clause: 1
 
 {% assign latest_post = collections.post | last %}
 
-{% assign next_talk = nil %}
-{% assign talk_count = 0 %}
-{% for year_data in talks %}
-  {% for talk in year_data.talks %}
-    {% if talk.upcoming %}{% if next_talk == nil %}{% assign next_talk = talk %}{% endif %}{% else %}{% unless talk.title contains "*" %}{% assign talk_count = talk_count | plus: 1 %}{% endunless %}{% endif %}
-  {% endfor %}
-{% endfor %}
+{% assign all_talks = talks | allTalks %}
+{% assign upcoming_talks = all_talks | upcomingTalks %}
+{% assign delivered_talks = all_talks | deliveredTalks %}
+{% assign latest_talk = delivered_talks | last %}
 {% assign first_year = talks | last %}
-
-{% unless next_talk %}
-  {% assign latest_year = talks | first %}
-  {% assign latest_talk = latest_year.talks | last %}
-{% endunless %}
 
 <h2 id="roles">Roles</h2>
 
@@ -68,15 +60,17 @@ clause: 1
     <dt>Latest post</dt>
     <dd><a href="{{ latest_post.url }}">{{ latest_post.data.title }}</a></dd>
   </div>
-  <div class="recent-item">
-    {%- if next_talk %}
+  {%- for talk in upcoming_talks %}
+  <div class="recent-item" data-talk-month="{{ talk.date | monthKey }}"{% unless forloop.first %} hidden{% endunless %}>
     <dt>Next talk</dt>
-    <dd><a href="/talks/#upcoming">{{ next_talk.title }}</a> <span class="recent-venue">{{ next_talk.event }}</span></dd>
-    {%- else %}
-    <dt>Latest talk</dt>
-    <dd><a href="/talks/#{{ latest_year.year }}">{{ latest_talk.title }}</a> <span class="recent-venue">{{ latest_talk.event }}</span></dd>
-    {%- endif %}
+    <dd><a href="/talks/#upcoming">{{ talk.title }}</a> <span class="recent-venue">{{ talk.event }}</span></dd>
   </div>
+  {%- else %}
+  <div class="recent-item">
+    <dt>Latest talk</dt>
+    <dd><a href="/talks/#{{ latest_talk.date | slice: -4, 4 }}">{{ latest_talk.title }}</a> <span class="recent-venue">{{ latest_talk.event }}</span></dd>
+  </div>
+  {%- endfor %}
 </dl>
 </div>
 
@@ -88,9 +82,11 @@ clause: 1
     <tr><th scope="col">Section</th><th scope="col">Contents</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/talks/"><span class="toc-num">2</span> Talks</a></td><td>{{ talk_count }} talks since {{ first_year.year }}, {{ podcasts.size }} podcasts{% if next_talk %}, and what is next{% endif %}</td></tr>
+    <tr><td><a href="/talks/"><span class="toc-num">2</span> Talks</a></td><td>{{ delivered_talks.size }} talks since {{ first_year.year }}, {{ podcasts.size }} podcasts{% if upcoming_talks.size > 0 %}, and what is next{% endif %}</td></tr>
     <tr><td><a href="/projects/"><span class="toc-num">3</span> Projects</a></td><td>Specifications and codebases, current and past</td></tr>
     <tr><td><a href="/blog/"><span class="toc-num">4</span> Blog</a></td><td>{{ collections.post.size }} posts, including the “What even is Ecma?” series</td></tr>
     <tr><td><a href="/uses/"><span class="toc-num">5</span> Uses</a></td><td>Tools and gear, each with a reason</td></tr>
   </tbody>
 </table>
+
+{% if upcoming_talks.size > 0 %}<script type="module" src="/js/upcoming.js"></script>{% endif %}

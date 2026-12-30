@@ -22,8 +22,8 @@ This repo commits to `main`; `pnpm validate` gates the deploy. Hooks come from `
 - **location**: `"City, CC"` using ISO 3166-1 alpha-2 country codes. Use `"Online"` for virtual events.
 - **flag**: Emoji flag matching the country code. Use `🌐` only for events with no geographic association.
 - **links**: Include `conf`, `video`, `slides`, `meetup`, or `event` as applicable. Add `video` whenever recordings exist.
-- **title**: Exact talk title. Append `\*` for undelivered talks (accepted but not given).
-- **upcoming**: Set `"upcoming": true` on talks that haven't happened yet. They render in a separate "Upcoming" section instead of "Past talks", and surface on the home page as "next talk". Remove the field once the talk has taken place; if it falls through, remove it and mark the talk undelivered.
+- **title**: Exact talk title, with `<em>` or `<code>` for emphasis or code. Append `\*` for undelivered talks (accepted, but not given by Ujjwal).
+- **Upcoming talks** need no flag: a talk is upcoming until its month ends, unless it is marked undelivered. The build works this out (`lib/talks.js`), and `src/js/upcoming.js` corrects a page viewed in a later month than it was built. If a talk falls through, mark it undelivered.
 - **Sorting**: Talks within a year are ordered chronologically (earliest first).
 
 ### `src/_data/podcasts.json`

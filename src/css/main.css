@@ -845,6 +845,10 @@ main > :first-child {
     font-size: 1rem;
     line-height: 1.55;
   }
+
+  & dd > :last-child {
+    margin-bottom: 0;
+  }
 }
 
 .entries--retired .entry dt,

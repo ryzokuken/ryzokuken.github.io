@@ -153,7 +153,7 @@
         {
           "name": "Nextcloud",
           "url": "https://nextcloud.com/",
-          "note": "Files, calendars and contacts on hardware I control. The sync is measurably worse than the commercial options; owning the data is worth the difference to me."
+          "note": "Files on hardware I control. The sync is measurably worse than the commercial options; owning the data is worth the difference to me."
         },
         {
           "name": "Syncthing",
@@ -163,7 +163,7 @@
         {
           "name": "DAVx5",
           "url": "https://www.davx5.com/",
-          "note": "The bridge that makes Nextcloud's calendars and contacts native on Android. CalDAV and CardDAV are decades-old standards that still quietly beat every proprietary equivalent."
+          "note": "The bridge that makes my Google and SOGo calendars native on Android. CalDAV and CardDAV are decades-old standards that still quietly beat every proprietary equivalent."
         },
         {
           "name": "NextDNS",

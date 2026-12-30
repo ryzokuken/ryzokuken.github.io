@@ -200,6 +200,15 @@ img {
   display: none !important;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .skip-link {
   position: absolute;
   top: -100%;
@@ -460,6 +469,17 @@ h3:target {
   }
 }
 
+/* Inline padding grows the hit area to 24px without moving any text. */
+.toc-brand a,
+.refs a,
+.index-table a,
+.link-list a,
+.post-meta a,
+.colophon a,
+a.talk-title {
+  padding-block: 0.25rem;
+}
+
 /* ========================================
    Prose
    ======================================== */
@@ -623,6 +643,10 @@ a.talk-title {
   list-style: none;
   font-family: var(--font-sans);
   font-size: var(--step--1);
+
+  & a {
+    position: relative;
+  }
 }
 
 .table-mark {

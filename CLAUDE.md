@@ -18,7 +18,7 @@ This repo commits to `main`; `pnpm validate` gates the deploy. Hooks come from `
 
 ### `src/_data/talks.json`
 
-- **date**: `"Mon YYYY"` format with 3-letter month abbreviations (`Jan`, `Feb`, …, `Dec`). Never full month names or year-only.
+- **date**: ISO 8601 year and month, `"YYYY-MM"`. Always include the month. Store dates this way and format them only in templates, with the `formatMonth` filter.
 - **location**: `"City, CC"` using ISO 3166-1 alpha-2 country codes. Use `"Online"` for virtual events.
 - **flag**: Emoji flag matching the country code. Use `🌐` only for events with no geographic association.
 - **links**: Include `conf`, `video`, `slides`, `meetup`, or `event` as applicable. Add `video` whenever recordings exist.
@@ -28,7 +28,7 @@ This repo commits to `main`; `pnpm validate` gates the deploy. Hooks come from `
 
 ### `src/_data/podcasts.json`
 
-- **date**: Same `"Mon YYYY"` format. Always include the month when known.
+- **date**: Same `"YYYY-MM"` format. Use `"YYYY"` only when the month is unknown.
 - **url**: Direct link to the episode page (not just the show's homepage).
 - **Sorting**: Entries are ordered chronologically across the entire array (earliest first).
 

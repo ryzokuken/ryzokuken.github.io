@@ -61,14 +61,14 @@ clause: 1
     <dd><a href="{{ latest_post.url }}">{{ latest_post.data.title }}</a></dd>
   </div>
   {%- for talk in upcoming_talks %}
-  <div class="recent-item" data-talk-month="{{ talk.date | monthKey }}"{% unless forloop.first %} hidden{% endunless %}>
+  <div class="recent-item" data-talk-month="{{ talk.date }}"{% unless forloop.first %} hidden{% endunless %}>
     <dt>Next talk</dt>
     <dd><a href="/talks/#upcoming">{{ talk.title }}</a> <span class="recent-venue">{{ talk.event }}</span></dd>
   </div>
   {%- else %}
   <div class="recent-item">
     <dt>Latest talk</dt>
-    <dd><a href="/talks/#{{ latest_talk.date | slice: -4, 4 }}">{{ latest_talk.title }}</a> <span class="recent-venue">{{ latest_talk.event }}</span></dd>
+    <dd><a href="/talks/#{{ latest_talk.date | slice: 0, 4 }}">{{ latest_talk.title }}</a> <span class="recent-venue">{{ latest_talk.event }}</span></dd>
   </div>
   {%- endfor %}
 </dl>

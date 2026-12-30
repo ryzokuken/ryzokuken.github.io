@@ -7,7 +7,7 @@
         "event": "MozFest",
         "location": "Barcelona, ES",
         "flag": "🇪🇸",
-        "date": "Oct 2026",
+        "date": "2026-10",
         "links": {
           "conf": "https://www.mozillafestival.org/"
         }
@@ -22,7 +22,7 @@
         "event": "FOSDEM (JavaScript Devroom)",
         "location": "Brussels, BE",
         "flag": "🇧🇪",
-        "date": "Feb 2025",
+        "date": "2025-02",
         "links": {
           "conf": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-4276-nobody-asks-how-is-javascript-/",
           "video": "https://video.fosdem.org/2025/ub5230/fosdem-2025-4276-nobody-asks-how-is-javascript-.mp4"
@@ -33,7 +33,7 @@
         "event": "FOSDEM (Inclusive Web Devroom)",
         "location": "Brussels, BE",
         "flag": "🇧🇪",
-        "date": "Feb 2025",
+        "date": "2025-02",
         "links": {
           "conf": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5561-solving-the-world-s-localization-problems/",
           "video": "https://video.fosdem.org/2025/k3201/fosdem-2025-5561-solving-the-world-s-localization-problems.mp4"
@@ -44,7 +44,7 @@
         "event": "JSWorld",
         "location": "Amsterdam, NL",
         "flag": "🇳🇱",
-        "date": "Mar 2025",
+        "date": "2025-03",
         "links": {
           "conf": "https://jsworldconference.com/"
         }
@@ -54,7 +54,7 @@
         "event": "TC39 Community Event",
         "location": "A Coruña, ES",
         "flag": "🇪🇸",
-        "date": "May 2025",
+        "date": "2025-05",
         "links": {
           "event": "https://www.meetup.com/gpul-labs/events/307842803/"
         }
@@ -64,7 +64,7 @@
         "event": "AtlanticaConf",
         "location": "A Coruña, ES",
         "flag": "🇪🇸",
-        "date": "Jun 2025",
+        "date": "2025-06",
         "links": {
           "conf": "https://pretalx.com/atlanticaconf-2025/speaker/YYQEB8/"
         }
@@ -74,7 +74,7 @@
         "event": "IndiaFOSS",
         "location": "Bengaluru, IN",
         "flag": "🇮🇳",
-        "date": "Sep 2025",
+        "date": "2025-09",
         "links": {
           "conf": "https://fossunited.org/c/indiafoss/2025/cfp/5063ce3cc1"
         }
@@ -89,7 +89,7 @@
         "event": "Future Frontend",
         "location": "Helsinki, FI",
         "flag": "🇫🇮",
-        "date": "Jun 2024",
+        "date": "2024-06",
         "links": {
           "conf": "https://futurefrontend.com/2024/schedule/#standardization",
           "video": "https://www.youtube.com/watch?v=ZTqNKLZ2vPg"
@@ -100,7 +100,7 @@
         "event": "Armada JS",
         "location": "Novi Sad, RS",
         "flag": "🇷🇸",
-        "date": "Dec 2024",
+        "date": "2024-12",
         "links": {
           "conf": "https://armada-js.com/"
         }
@@ -115,7 +115,7 @@
         "event": "BeJS",
         "location": "Brussels, BE",
         "flag": "🇧🇪",
-        "date": "May 2023",
+        "date": "2023-05",
         "links": {
           "conf": "https://www.bejs.io/"
         }
@@ -130,7 +130,7 @@
         "event": "BeJS Conf",
         "location": "Brussels, BE",
         "flag": "🇧🇪",
-        "date": "May 2022",
+        "date": "2022-05",
         "links": {
           "conf": "https://web.archive.org/web/20251210205741/https://www.bejs.io/conf"
         }
@@ -140,7 +140,7 @@
         "event": "CodeFest",
         "location": "Novosibirsk, RU",
         "flag": "🇷🇺",
-        "date": "May 2022",
+        "date": "2022-05",
         "links": {
           "conf": "https://12.codefest.ru/"
         }
@@ -150,7 +150,7 @@
         "event": "CityJS",
         "location": "Athens, GR",
         "flag": "🇬🇷",
-        "date": "May 2022",
+        "date": "2022-05",
         "links": {
           "conf": "https://greece.cityjsconf.org/"
         }
@@ -160,7 +160,7 @@
         "event": "EnterJS",
         "location": "Darmstadt, DE",
         "flag": "🇩🇪",
-        "date": "Jun 2022",
+        "date": "2022-06",
         "links": {
           "conf": "https://enterjs.de/"
         }
@@ -170,7 +170,7 @@
         "event": "WD Global Scope",
         "location": "Online",
         "flag": "🇦🇺",
-        "date": "Jul 2022",
+        "date": "2022-07",
         "links": {
           "conf": "https://webdirections.org/globalscope/"
         }
@@ -180,7 +180,7 @@
         "event": "Nordic.js",
         "location": "Stockholm, SE",
         "flag": "🇸🇪",
-        "date": "Oct 2022",
+        "date": "2022-10",
         "links": {
           "conf": "https://nordicjs.com/2022",
           "video": "https://www.youtube.com/watch?v=Xh0mFw0E500"
@@ -196,7 +196,7 @@
         "event": "JSNation",
         "location": "Online",
         "flag": "🇳🇱",
-        "date": "Jun 2021",
+        "date": "2021-06",
         "links": {
           "conf": "https://live.jsnation.com/",
           "video": "https://portal.gitnation.org/contents/how-to-outsmart-time-building-futuristic-javascript-apps-using-temporal"
@@ -207,7 +207,7 @@
         "event": "JSLovers",
         "location": "Online",
         "flag": "🇮🇳",
-        "date": "Aug 2021",
+        "date": "2021-08",
         "links": {
           "meetup": "https://www.meetup.com/jslovers/events/280029233/",
           "slides": "https://ryzokuken.dev/slides/2021-08-tc39"
@@ -218,7 +218,7 @@
         "event": "RndTechConf",
         "location": "Rostov-on-Don, RU",
         "flag": "🇷🇺",
-        "date": "Sep 2021",
+        "date": "2021-09",
         "links": {
           "conf": "https://web.archive.org/web/20250612183457/https://rndtech.pro/"
         }
@@ -228,7 +228,7 @@
         "event": "Rif",
         "location": "Voronezh, RU",
         "flag": "🇷🇺",
-        "date": "Sep 2021",
+        "date": "2021-09",
         "links": {
           "conf": "https://2021.rifvrn.ru/",
           "slides": "https://ryzokuken.dev/slides/2021-09-tc39-rif"
@@ -239,7 +239,7 @@
         "event": "MoscowJS 50",
         "location": "Moscow, RU",
         "flag": "🇷🇺",
-        "date": "Sep 2021",
+        "date": "2021-09",
         "links": {
           "conf": "https://moscowjs.org/events/moscowjs-50/",
           "slides": "https://ryzokuken.dev/slides/2021-09-tc39-moscowjs"
@@ -250,7 +250,7 @@
         "event": "DataArt IT Talks",
         "location": "Saint Petersburg, RU",
         "flag": "🇷🇺",
-        "date": "Sep 2021",
+        "date": "2021-09",
         "links": {
           "video": "https://youtu.be/BExPpIEl_V4"
         }
@@ -260,7 +260,7 @@
         "event": "WD Code",
         "location": "Online",
         "flag": "🇦🇺",
-        "date": "Sep 2021",
+        "date": "2021-09",
         "links": {
           "slides": "https://ryzokuken.dev/slides/2021-09-temporal/"
         }
@@ -270,7 +270,7 @@
         "event": "JetBrains JS Day",
         "location": "Online",
         "flag": "🌐",
-        "date": "Sep 2021",
+        "date": "2021-09",
         "links": {
           "conf": "https://pages.jetbrains.com/javascript-day-2021",
           "slides": "https://ryzokuken.dev/slides/2021-10-tc39-jetbrains/"
@@ -281,7 +281,7 @@
         "event": "BeJS",
         "location": "Online",
         "flag": "🇧🇪",
-        "date": "Oct 2021",
+        "date": "2021-10",
         "links": {
           "conf": "https://www.bejs.io/"
         }
@@ -291,7 +291,7 @@
         "event": "HolyJS",
         "location": "Online",
         "flag": "🇷🇺",
-        "date": "Nov 2021",
+        "date": "2021-11",
         "links": {
           "conf": "https://holyjs-moscow.ru/",
           "slides": "https://ryzokuken.dev/slides/2021-11-multicore/"
@@ -302,7 +302,7 @@
         "event": "JSConf India",
         "location": "Online",
         "flag": "🇮🇳",
-        "date": "Nov 2021",
+        "date": "2021-11",
         "links": {
           "conf": "https://www.jsconf.in/",
           "slides": "https://ryzokuken.dev/slides/2021-11-multicore-jsconfin/"
@@ -313,7 +313,7 @@
         "event": "OSDHack",
         "location": "Online",
         "flag": "🇮🇳",
-        "date": "Nov 2021",
+        "date": "2021-11",
         "links": {
           "conf": "https://web.archive.org/web/20240101195946/https://www.osdhackjiit.com/",
           "slides": "https://ryzokuken.dev/slides/2021-11-multicore-osdhack/"
@@ -329,7 +329,7 @@
         "event": "JSHeroes",
         "location": "Cluj-Napoca, RO",
         "flag": "🇷🇴",
-        "date": "Apr 2020",
+        "date": "2020-04",
         "links": {
           "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
         }
@@ -339,7 +339,7 @@
         "event": "CodeFest",
         "location": "Online",
         "flag": "🇷🇺",
-        "date": "May 2020",
+        "date": "2020-05",
         "links": {
           "conf": "https://o.codefest.ru/",
           "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
@@ -350,7 +350,7 @@
         "event": "HolyJS",
         "location": "Online",
         "flag": "🇷🇺",
-        "date": "Jul 2020",
+        "date": "2020-07",
         "links": {
           "conf": "https://2020.holyjs-piter.ru/en/",
           "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
@@ -361,7 +361,7 @@
         "event": "FrontCon",
         "location": "Online",
         "flag": "🇱🇻",
-        "date": "Aug 2020",
+        "date": "2020-08",
         "links": {
           "conf": "https://2020.frontcon.com/",
           "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
@@ -372,7 +372,7 @@
         "event": "IUC 44",
         "location": "Online",
         "flag": "🇺🇸",
-        "date": "Oct 2020",
+        "date": "2020-10",
         "links": {
           "conf": "https://web.archive.org/web/20220929200029/https://events.omg.org/iuc44/",
           "slides": "https://docs.google.com/presentation/d/1nEnkIu4BpS9S-_K4WR-glfgB9sbjWEP9DeUXuKnrkkQ/edit?usp=sharing"
@@ -383,7 +383,7 @@
         "event": "Alibaba D2",
         "location": "Online",
         "flag": "🇨🇳",
-        "date": "Dec 2020",
+        "date": "2020-12",
         "links": {
           "conf": "https://web.archive.org/web/20211017125540/https://www.alibabaf2e.com/",
           "slides": "https://docs.google.com/presentation/d/1kQcq6KzPbgW55BC7KSu7zURhiRcuccqS3EIzewiZHqw/edit?usp=sharing"
@@ -399,7 +399,7 @@
         "event": "Lectorium POTOK",
         "location": "Novosibirsk, RU",
         "flag": "🇷🇺",
-        "date": "Mar 2019",
+        "date": "2019-03",
         "links": {
           "meetup": "https://www.meetup.com/%D0%9B%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D0%B9-%D0%B1%D0%B0%D1%80-%D0%9F%D0%9E%D0%A2%D0%9E%D0%9A/"
         }
@@ -409,7 +409,7 @@
         "event": "CodeFest",
         "location": "Novosibirsk, RU",
         "flag": "🇷🇺",
-        "date": "Mar 2019",
+        "date": "2019-03",
         "links": {
           "conf": "https://2019.codefest.ru/lecture/1401",
           "slides": "https://docs.google.com/presentation/d/12z2SzP3fNKnAhPOEOsCywBDwVaofpmtksp5XX0aB_v4/present?usp=sharing"
@@ -420,7 +420,7 @@
         "event": "FrontCon",
         "location": "Riga, LV",
         "flag": "🇱🇻",
-        "date": "Apr 2019",
+        "date": "2019-04",
         "links": {
           "slides": "https://docs.google.com/presentation/d/12z2SzP3fNKnAhPOEOsCywBDwVaofpmtksp5XX0aB_v4/present?usp=sharing"
         }
@@ -430,7 +430,7 @@
         "event": "HolyJS",
         "location": "Saint Petersburg, RU",
         "flag": "🇷🇺",
-        "date": "May 2019",
+        "date": "2019-05",
         "links": {
           "conf": "https://holyjs-piter.ru/en/",
           "slides": "https://www.icloud.com/keynote/0FTx-eXLlxeo8JHfuWM3cY1FQ#To_ESM_is_human"
@@ -441,7 +441,7 @@
         "event": "SingaporeJS",
         "location": "Singapore, SG",
         "flag": "🇸🇬",
-        "date": "Jun 2019",
+        "date": "2019-06",
         "links": {
           "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing"
         }
@@ -451,7 +451,7 @@
         "event": "JSConf Asia",
         "location": "Singapore, SG",
         "flag": "🇸🇬",
-        "date": "Jun 2019",
+        "date": "2019-06",
         "links": {
           "conf": "https://www.meetup.com/Singapore-JS/events/261294292/"
         }
@@ -461,7 +461,7 @@
         "event": "NodeConf CO",
         "location": "Medellín, CO",
         "flag": "🇨🇴",
-        "date": "Jun 2019",
+        "date": "2019-06",
         "links": {
           "conf": "https://colombia.nodeconf.com/",
           "slides": "https://www.icloud.com/keynote/0t_AxOq1suixa5WAH0VK0Nm7A#The_state_of_crypto_in_Nodejs"
@@ -472,7 +472,7 @@
         "event": "Node.js Armenia",
         "location": "Yerevan, AM",
         "flag": "🇦🇲",
-        "date": "Jul 2019",
+        "date": "2019-07",
         "links": {
           "slides": "https://www.icloud.com/keynote/0FTx-eXLlxeo8JHfuWM3cY1FQ#To_ESM_is_human"
         }
@@ -482,7 +482,7 @@
         "event": "ArmadaJS",
         "location": "Novi Sad, RS",
         "flag": "🇷🇸",
-        "date": "Sep 2019",
+        "date": "2019-09",
         "links": {
           "conf": "https://www.armada-js.com/"
         }
@@ -492,7 +492,7 @@
         "event": "Auth0 Meetup",
         "location": "Online",
         "flag": "🌐",
-        "date": "Oct 2019",
+        "date": "2019-10",
         "links": {
           "meetup": "https://www.meetup.com/Auth0-Online-Meetup/events/265223014/",
           "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing"
@@ -503,7 +503,7 @@
         "event": "KharkivJS",
         "location": "Kharkiv, UA",
         "flag": "🇺🇦",
-        "date": "Oct 2019",
+        "date": "2019-10",
         "links": {
           "conf": "https://kharkivjs.org/"
         }
@@ -518,7 +518,7 @@
         "event": "Node.js BLR",
         "location": "Bangalore, IN",
         "flag": "🇮🇳",
-        "date": "Nov 2018",
+        "date": "2018-11",
         "links": {
           "meetup": "https://www.meetup.com/Polyglot-Languages-Runtimes-Java-JVM-nodejs-Swift/events/256057028/",
           "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing"
@@ -529,7 +529,7 @@
         "event": "HolyJS",
         "location": "Moscow, RU",
         "flag": "🇷🇺",
-        "date": "Nov 2018",
+        "date": "2018-11",
         "links": {
           "conf": "https://holyjs.ru/archive/2018%20Moscow/talks/6g4xjkgsnciuakeawk24a6/",
           "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing"

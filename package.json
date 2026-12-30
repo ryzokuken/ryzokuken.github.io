@@ -13,7 +13,7 @@
     "fmt:check": "oxfmt --check eleventy.config.js vitest.config.js lib src/js test",
     "lint:actions": "actionlint && zizmor .github",
     "test": "vitest run",
-    "test:links": "linkinator _site --recurse --skip \"slides\" --skip \"gc\\.zgo\\.at\" --skip \"meetup\\.com\" --skip \"web\\.archive\\.org\"",
+    "test:links": "linkinator _site --recurse --skip \"slides\" --skip \"gc\\.zgo\\.at\" --skip \"meetup\\.com\" --skip \"pocketcasts\\.com\" --skip \"web\\.archive\\.org\"",
     "validate": "pnpm test && pnpm build && pnpm lint && pnpm lint:js && pnpm fmt:check",
     "prepare": "simple-git-hooks"
   },

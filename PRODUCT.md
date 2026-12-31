@@ -78,7 +78,7 @@ developer-advocate site could not truthfully make this claim.
 ## Evidence on Hand
 
 - Talks since 2018, some with video links and some upcoming (`src/_data/talks.json`).
-- Podcast appearances (`src/_data/podcasts.json`).
+- Podcast appearances and interviews (`src/_data/podcasts.json`).
 - Blog posts, including the two-part Ecma series (`src/blog/`).
 - Current and past projects with role notes (`src/projects.md`).
 - Tools and gear, each with a rationale (`src/_data/uses.json`).

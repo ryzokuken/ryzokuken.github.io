@@ -22,10 +22,6 @@ _Avoid_: Session, presentation
 A talk whose month has not ended yet, unless it is undelivered.
 _Avoid_: Scheduled talk, future talk
 
-**Recorded talk**:
-A delivered talk with a video recording. Audio-only recordings and slide decks do not make a talk recorded.
-_Avoid_: Video talk
-
 **Undelivered talk**:
 A talk that was accepted but that Ujjwal did not give, for any reason, including when someone else gave it.
 _Avoid_: Cancelled talk

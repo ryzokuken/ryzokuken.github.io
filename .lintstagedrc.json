@@ -2,7 +2,7 @@
   "*.{html,liquid,md}": [
     "markuplint"
   ],
-  "{eleventy.config.js,vitest.config.js,lib/**/*.js,src/js/**/*.js,test/**/*.js}": [
+  "{eleventy.config.js,vitest.config.js,lib/**/*.js,scripts/**/*.js,src/js/**/*.js,test/**/*.js}": [
     "oxfmt",
     "oxlint --deny-warnings",
     "vitest related --run --passWithNoTests"

@@ -6,7 +6,7 @@ Product context (audience, purpose, constraints) lives in `PRODUCT.md`.
 
 ## Workflow
 
-This repo commits to `main`; `pnpm validate` gates the deploy. Hooks come from `pnpm install`. `pnpm lint:actions` (also run on push) needs `actionlint` and `zizmor` installed on the machine. The link crawl, `pnpm test:links`, is not part of `validate`; a weekly workflow runs it.
+Work on a branch and open a pull request against `main`. A merge to `main` deploys the live site, so never merge or push to `main` without Ujjwal's explicit yes. `pnpm validate` gates the merge and the deploy, but it does not notice changed wording, missing entries or a different look. The `changes` job in CI reports those: read its summary, and tell Ujjwal about anything the task didn't ask for. Hooks come from `pnpm install`. `pnpm lint:actions` (also run on push) needs `actionlint` and `zizmor` installed on the machine. The link crawl, `pnpm test:links`, is not part of `validate`; a weekly workflow runs it.
 
 ## Development rules
 

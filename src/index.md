@@ -34,6 +34,8 @@ clause: 1
 {% assign latest_talk = delivered_talks | last %}
 {% assign first_year = talks | last %}
 
+<p>I work on how JavaScript handles the world’s languages: I co-edit its internationalization specification, and I’m helping to bring translatable messages to the language itself. I also speak about how web standards get made, and I’m always glad to hear about talks, collaborations or a good conversation.</p>
+
 <h2 id="roles">Roles</h2>
 
 <ol class="steps">

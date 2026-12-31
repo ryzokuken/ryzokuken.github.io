@@ -44,13 +44,17 @@ Holds podcast appearances and interviews; the page lists them in one table.
 
 ## Website design guidelines
 
-`DESIGN.md` is the authority for visual decisions, including responsive behavior and dark mode. Mind its Understatement Rule: the site never names or labels itself as a spec. Domain terms live in `CONTEXT.md`.
+`DESIGN.md` is the authority for visual decisions, including responsive behavior and dark mode. Mind its Understatement Rule: the site never names or labels itself as a spec. Domain terms live in `GLOSSARY.md`.
 
 ### Emoji
 
 The site uses country flags and icons throughout. Windows lacks native support for emoji flags; Twemoji is loaded from a CDN in `src/_includes/layout.liquid` on pages that set `flags: true` in front matter.
 
 ## Agent skills
+
+### Web platform guidance
+
+Run the `modern-web-guidance` commands with `pnpx` in place of `npx -y`. `npx` stops with `EBADDEVENGINES` in this repo unless the machine's own Node is 26 or later.
 
 ### Issue tracker
 
@@ -62,4 +66,4 @@ Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `
 
 ### Domain docs
 
-Single-context layout: `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+Single-context layout: `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.

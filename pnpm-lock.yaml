@@ -1678,8 +1678,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@5.0.2:
-    resolution: {integrity: sha512-ONTm2jCMAVZjgQa/Fy1kScXsuOoF5NPTsoFBdE1KVIZ2vAh/r9+Bqo+0jINCBYnavTPQZz38QzFTme79ENoN3Q==}
+  linkify-it@5.0.5:
+    resolution: {integrity: sha512-cZMwSM3dmTyx4LasHii3h0FVzDpdTNPnFSGMzYzi9NQYyl3uIUUb/WbqlJsRqILv7YYX7YrgwzxcRY/VIXTCkQ==}
 
   linkinator@8.1.0:
     resolution: {integrity: sha512-3AeucoHrnlsbxPinqP1w0bsVvit2ESRSFEhFoHAsJf8CNjvmNGny/f/AgtYQXVmz+x9qn+a74DlPX06yYbSRXg==}
@@ -1720,8 +1720,8 @@ packages:
   magic-string@1.4.3:
     resolution: {integrity: sha512-z12OxmaPGE0F4xlpGdjuAUckipLpQlTAuAmyGhNoD7ODpYUzvDfvtxUbjM/jwznyP178oju/KDdyi220wNJ0RQ==}
 
-  markdown-it@14.3.0:
-    resolution: {integrity: sha512-RCEsPjR+sr0x+AuYp601tKTkgFG4YEPLCzHST3cQ/fhlJkqAkz1L2/Qbp1j9qw5SBwQHFBoW8+hoN5xssOF0Tw==}
+  markdown-it@14.5.0:
+    resolution: {integrity: sha512-DaTE4V8FklYoFnYiMocYyV5RDAGU+SRrInH481PvKFCZD7txEFQAsLBBevPlF4ImeegKTdWoQnThKHOcm8xYVw==}
     hasBin: true
 
   marked-gfm-heading-id@4.1.4:
@@ -2524,7 +2524,7 @@ snapshots:
       kleur: 4.1.5
       liquidjs: 10.30.0
       luxon: 3.7.2
-      markdown-it: 14.3.0
+      markdown-it: 14.5.0
       minimist: 1.2.8
       moo: 0.5.2
       node-retrieve-globals: 6.0.1
@@ -3901,7 +3901,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@5.0.2:
+  linkify-it@5.0.5:
     dependencies:
       uc.micro: 2.1.0
 
@@ -3954,11 +3954,11 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  markdown-it@14.3.0:
+  markdown-it@14.5.0:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
-      linkify-it: 5.0.2
+      linkify-it: 5.0.5
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0

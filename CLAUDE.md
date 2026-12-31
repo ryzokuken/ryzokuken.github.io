@@ -28,6 +28,8 @@ This repo commits to `main`; `pnpm validate` gates the deploy. Hooks come from `
 
 ### `src/_data/podcasts.json`
 
+Holds podcast appearances and interviews; the page lists them in one table.
+
 - **date**: Same `"YYYY-MM"` format. If the publication month is unknown, use the month the episode was posted online.
 - **url**: Direct link to the episode page (not just the show's homepage).
 - **Sorting**: Entries are ordered chronologically across the entire array (earliest first).

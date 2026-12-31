@@ -49,13 +49,13 @@ clause: 2
 
 {% include "talks-list.liquid" %}
 
-## Podcasts
+<h2 id="podcasts">Podcasts and interviews</h2>
 
 <div class="table-wrap">
 <table class="talk-table podcast-table">
-  <caption>Podcast appearances, newest first</caption>
+  <caption>Podcast appearances and interviews, newest first</caption>
   <thead>
-    <tr><th scope="col">Date</th><th scope="col">Episode</th><th scope="col">Show</th></tr>
+    <tr><th scope="col">Date</th><th scope="col">Title</th><th scope="col">Show</th></tr>
   </thead>
   <tbody>
 {%- for podcast in podcasts reversed %}

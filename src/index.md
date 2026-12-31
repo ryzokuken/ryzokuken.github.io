@@ -84,7 +84,7 @@ clause: 1
     <tr><th scope="col">Section</th><th scope="col">Contents</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="/talks/"><span class="toc-num">2</span> Talks</a></td><td>{{ delivered_talks.size }} talks since {{ first_year.year }}, {{ podcasts.size }} podcasts{% if upcoming_talks.size > 0 %}, and what is next{% endif %}</td></tr>
+    <tr><td><a href="/talks/"><span class="toc-num">2</span> Talks</a></td><td>{{ delivered_talks.size }} talks since {{ first_year.year }}, {{ podcasts.size }} podcasts and interviews{% if upcoming_talks.size > 0 %}, and what is next{% endif %}</td></tr>
     <tr><td><a href="/projects/"><span class="toc-num">3</span> Projects</a></td><td>Specifications and codebases, current and past</td></tr>
     <tr><td><a href="/blog/"><span class="toc-num">4</span> Blog</a></td><td>{{ collections.post.size }} posts, including the “What even is Ecma?” series</td></tr>
     <tr><td><a href="/uses/"><span class="toc-num">5</span> Uses</a></td><td>Tools and gear, each with a reason</td></tr>

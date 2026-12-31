@@ -28,4 +28,7 @@ _Avoid_: Cancelled talk
 
 **Podcast appearance**:
 An episode of someone else's show in which Ujjwal is a guest.
-_Avoid_: Podcast, interview
+_Avoid_: Podcast
+
+**Interview**:
+A published conversation with Ujjwal that is not an episode of a podcast. Listed together with podcast appearances.

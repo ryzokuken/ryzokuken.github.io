@@ -36,6 +36,7 @@
         "date": "2025-02",
         "links": {
           "conf": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5561-solving-the-world-s-localization-problems/",
+          "slides": "https://docs.google.com/presentation/d/1c2CEMWzzoLq3SidZP-E_RI-t31uGmFz3YwElCN3dqYc/edit?usp=sharing",
           "video": "https://video.fosdem.org/2025/k3201/fosdem-2025-5561-solving-the-world-s-localization-problems.mp4"
         }
       },
@@ -47,6 +48,26 @@
         "date": "2025-03",
         "links": {
           "conf": "https://jsworldconference.com/"
+        }
+      },
+      {
+        "title": "MessageFormat: The future of i18n on the web",
+        "event": "AmsterdamJS",
+        "location": "Amsterdam, NL",
+        "flag": "🇳🇱",
+        "date": "2025-03",
+        "links": {
+          "event": "https://guild.host/events/amsterdamjs-special-pkef1v"
+        }
+      },
+      {
+        "title": "TC39 Panel",
+        "event": "AmsterdamJS",
+        "location": "Amsterdam, NL",
+        "flag": "🇳🇱",
+        "date": "2025-03",
+        "links": {
+          "event": "https://guild.host/events/amsterdamjs-special-pkef1v"
         }
       },
       {
@@ -76,7 +97,8 @@
         "flag": "🇮🇳",
         "date": "2025-09",
         "links": {
-          "conf": "https://fossunited.org/c/indiafoss/2025/cfp/5063ce3cc1"
+          "conf": "https://fossunited.org/c/indiafoss/2025/cfp/5063ce3cc1",
+          "video": "https://www.youtube.com/watch?v=a3y2TW2tJvU"
         }
       }
     ]
@@ -84,6 +106,18 @@
   {
     "year": "2024",
     "talks": [
+      {
+        "title": "MessageFormat: The future of i18n on the web",
+        "event": "FOSDEM (JavaScript Devroom)",
+        "location": "Brussels, BE",
+        "flag": "🇧🇪",
+        "date": "2024-02",
+        "links": {
+          "conf": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2832-messageformat-the-future-of-i18n-on-the-web/",
+          "slides": "https://docs.google.com/presentation/d/1mmnaYahyDFMkMMoFGpRdNZyNA9TTtnudZPfxUEOjeLQ/edit?usp=sharing",
+          "video": "https://video.fosdem.org/2024/h1301/fosdem-2024-2832-messageformat-the-future-of-i18n-on-the-web.mp4"
+        }
+      },
       {
         "title": "Standardization (talk + panel)",
         "event": "Future Frontend",
@@ -102,7 +136,7 @@
         "flag": "🇷🇸",
         "date": "2024-12",
         "links": {
-          "conf": "https://armada-js.com/"
+          "conf": "https://www.armada-js.com/speakers/2024/ujjwal-sharma/"
         }
       }
     ]
@@ -117,7 +151,8 @@
         "flag": "🇧🇪",
         "date": "2023-05",
         "links": {
-          "conf": "https://www.bejs.io/"
+          "conf": "https://www.react.brussels/talks/tc-39-panel-java-script-inside-out-how-your-favorite-programming-language-is-being-created",
+          "video": "https://www.youtube.com/watch?v=Z8ymDfc0iAA"
         }
       }
     ]
@@ -127,12 +162,25 @@
     "talks": [
       {
         "title": "Multicore JS",
+        "event": "OSDHack",
+        "location": "Online",
+        "flag": "🇮🇳",
+        "date": "2022-01",
+        "links": {
+          "conf": "https://web.archive.org/web/20240101195946/https://www.osdhackjiit.com/",
+          "slides": "https://ryzokuken.dev/slides/2021-11-multicore-osdhack/",
+          "video": "https://www.youtube.com/watch?v=SRGKfUl1km0"
+        }
+      },
+      {
+        "title": "Multicore JS",
         "event": "BeJS Conf",
         "location": "Brussels, BE",
         "flag": "🇧🇪",
         "date": "2022-05",
         "links": {
-          "conf": "https://web.archive.org/web/20251210205741/https://www.bejs.io/conf"
+          "conf": "https://www.react.brussels/talks/multicore-javascript-past-present-and-future-ujjwal-sharma",
+          "video": "https://www.youtube.com/watch?v=G3xKnOTu4Cw"
         }
       },
       {
@@ -152,17 +200,39 @@
         "flag": "🇬🇷",
         "date": "2022-05",
         "links": {
-          "conf": "https://greece.cityjsconf.org/"
+          "conf": "https://greece.cityjsconf.org/",
+          "video": "https://www.youtube.com/watch?v=FNGFlnUteBU"
+        }
+      },
+      {
+        "title": "TC39 Panel",
+        "event": "BeJS Conf",
+        "location": "Brussels, BE",
+        "flag": "🇧🇪",
+        "date": "2022-05",
+        "links": {
+          "conf": "https://www.react.brussels/talks/ins-and-outs-of-how-the-java-script-specs-are-written-decided-tc-39-panel-discussion",
+          "video": "https://www.youtube.com/watch?v=vLrMJTAmUhA"
         }
       },
       {
         "title": "Multicore JS",
         "event": "EnterJS",
-        "location": "Darmstadt, DE",
+        "location": "Online",
         "flag": "🇩🇪",
         "date": "2022-06",
         "links": {
-          "conf": "https://enterjs.de/"
+          "conf": "https://enterjs.de/2022/lecture.php?id=13724"
+        }
+      },
+      {
+        "title": "What's new in ECMAScript?",
+        "event": "OpenJS World",
+        "location": "Online",
+        "flag": "🇺🇸",
+        "date": "2022-06",
+        "links": {
+          "video": "https://www.youtube.com/watch?v=WyQpBOh_tVo"
         }
       },
       {
@@ -172,7 +242,8 @@
         "flag": "🇦🇺",
         "date": "2022-07",
         "links": {
-          "conf": "https://webdirections.org/globalscope/"
+          "conf": "https://webdirections.org/globalscope/",
+          "video": "https://conffab.com/presentation/multicore-js-past-present-and-future/"
         }
       },
       {
@@ -183,7 +254,7 @@
         "date": "2022-10",
         "links": {
           "conf": "https://nordicjs.com/2022",
-          "video": "https://www.youtube.com/watch?v=Xh0mFw0E500"
+          "video": "https://www.youtube.com/watch?v=pN1Ez6aDcSA"
         }
       }
     ]
@@ -191,6 +262,28 @@
   {
     "year": "2021",
     "talks": [
+      {
+        "title": "Date and time on the Internet",
+        "event": "IETF 110",
+        "location": "Online",
+        "flag": "🌐",
+        "date": "2021-03",
+        "links": {
+          "video": "https://www.youtube.com/watch?v=8iOHKv_C2ms"
+        }
+      },
+      {
+        "title": "How to outsmart time",
+        "event": "HolyJS",
+        "location": "Online",
+        "flag": "🇷🇺",
+        "date": "2021-04",
+        "links": {
+          "conf": "https://holyjs.ru/en/archive/2021%20Piter/talks/10006000-how-to-outsmart-time-building-futuristic-javascript-applications-using-temporal/",
+          "slides": "https://squidex.jugru.team/api/assets/srm/12wU1NQPZadALjlu4uMwU6/how-to-outsmart-time-.pdf",
+          "video": "https://www.youtube.com/watch?v=IatmjXy5x6A"
+        }
+      },
       {
         "title": "How to outsmart time",
         "event": "JSNation",
@@ -241,8 +334,9 @@
         "flag": "🇷🇺",
         "date": "2021-09",
         "links": {
-          "conf": "https://moscowjs.org/events/moscowjs-50/",
-          "slides": "https://ryzokuken.dev/slides/2021-09-tc39-moscowjs"
+          "conf": "https://moscowjs.org/talks/tc39-demystified/",
+          "slides": "https://ryzokuken.dev/slides/2021-09-tc39-moscowjs",
+          "video": "https://www.youtube.com/watch?v=AHg0Os14JCU"
         }
       },
       {
@@ -262,7 +356,8 @@
         "flag": "🇦🇺",
         "date": "2021-09",
         "links": {
-          "slides": "https://ryzokuken.dev/slides/2021-09-temporal/"
+          "slides": "https://ryzokuken.dev/slides/2021-09-temporal/",
+          "video": "https://conffab.com/presentation/how-to-outsmart-time-building-futuristic-javascript-applications-using-temporal/"
         }
       },
       {
@@ -270,10 +365,11 @@
         "event": "JetBrains JS Day",
         "location": "Online",
         "flag": "🌐",
-        "date": "2021-09",
+        "date": "2021-10",
         "links": {
-          "conf": "https://pages.jetbrains.com/javascript-day-2021",
-          "slides": "https://ryzokuken.dev/slides/2021-10-tc39-jetbrains/"
+          "conf": "https://www.jetbrains.com/guide/javascript/links/jsday-2021/tc39-demystified/",
+          "slides": "https://ryzokuken.dev/slides/2021-10-tc39-jetbrains/",
+          "video": "https://www.youtube.com/watch?v=YLHhRpaPly8"
         }
       },
       {
@@ -293,7 +389,7 @@
         "flag": "🇷🇺",
         "date": "2021-11",
         "links": {
-          "conf": "https://holyjs-moscow.ru/",
+          "conf": "https://holyjs.ru/en/archive/2021%20Moscow/talks/10007249-multicore-javascript-past-present-and-future/",
           "slides": "https://ryzokuken.dev/slides/2021-11-multicore/"
         }
       },
@@ -305,18 +401,8 @@
         "date": "2021-11",
         "links": {
           "conf": "https://www.jsconf.in/",
-          "slides": "https://ryzokuken.dev/slides/2021-11-multicore-jsconfin/"
-        }
-      },
-      {
-        "title": "Multicore JS",
-        "event": "OSDHack",
-        "location": "Online",
-        "flag": "🇮🇳",
-        "date": "2021-11",
-        "links": {
-          "conf": "https://web.archive.org/web/20240101195946/https://www.osdhackjiit.com/",
-          "slides": "https://ryzokuken.dev/slides/2021-11-multicore-osdhack/"
+          "slides": "https://ryzokuken.dev/slides/2021-11-multicore-jsconfin/",
+          "video": "https://www.youtube.com/watch?v=9X1fSakYAJQ"
         }
       }
     ]
@@ -341,8 +427,9 @@
         "flag": "🇷🇺",
         "date": "2020-05",
         "links": {
-          "conf": "https://o.codefest.ru/",
-          "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
+          "conf": "https://o.codefest.ru/lecture/1666",
+          "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing",
+          "video": "https://www.youtube.com/watch?v=lkVGQJ0jWQw"
         }
       },
       {
@@ -352,8 +439,9 @@
         "flag": "🇷🇺",
         "date": "2020-07",
         "links": {
-          "conf": "https://2020.holyjs-piter.ru/en/",
-          "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
+          "conf": "https://holyjs.ru/en/archive/2020%20Piter/talks/10003377-tempus-fugit-a-story-of-time/",
+          "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing",
+          "video": "https://www.youtube.com/watch?v=3F2A708c1o0"
         }
       },
       {
@@ -363,7 +451,7 @@
         "flag": "🇱🇻",
         "date": "2020-08",
         "links": {
-          "conf": "https://2020.frontcon.com/",
+          "conf": "https://2020.frontcon.com/sessions/tempus-fugit-a-story-of-time/",
           "slides": "https://docs.google.com/presentation/d/1yJ8SMiw_EwYMh8fHJcL_pVr6ZtNENeSoo9k9bEDXuuI/edit?usp=sharing"
         }
       },
@@ -412,7 +500,8 @@
         "date": "2019-03",
         "links": {
           "conf": "https://2019.codefest.ru/lecture/1401",
-          "slides": "https://docs.google.com/presentation/d/12z2SzP3fNKnAhPOEOsCywBDwVaofpmtksp5XX0aB_v4/present?usp=sharing"
+          "slides": "https://docs.google.com/presentation/d/12z2SzP3fNKnAhPOEOsCywBDwVaofpmtksp5XX0aB_v4/present?usp=sharing",
+          "video": "https://www.youtube.com/watch?v=qOdCNYHSk_o"
         }
       },
       {
@@ -422,7 +511,19 @@
         "flag": "🇱🇻",
         "date": "2019-04",
         "links": {
-          "slides": "https://docs.google.com/presentation/d/12z2SzP3fNKnAhPOEOsCywBDwVaofpmtksp5XX0aB_v4/present?usp=sharing"
+          "slides": "https://docs.google.com/presentation/d/12z2SzP3fNKnAhPOEOsCywBDwVaofpmtksp5XX0aB_v4/present?usp=sharing",
+          "video": "https://www.youtube.com/watch?v=qeWQu2iii1U"
+        }
+      },
+      {
+        "title": "The <em>other</em> spec",
+        "event": "DevClub.lv",
+        "location": "Riga, LV",
+        "flag": "🇱🇻",
+        "date": "2019-04",
+        "links": {
+          "meetup": "https://devclub.lv/the-other-spec-internationalization-in-javascript-by-ujjwal-sharma-at-frontend-focused-74th-devclub-lv/",
+          "video": "https://www.youtube.com/watch?v=0ZFQOMUK_BI"
         }
       },
       {
@@ -432,7 +533,7 @@
         "flag": "🇷🇺",
         "date": "2019-05",
         "links": {
-          "conf": "https://holyjs-piter.ru/en/",
+          "conf": "https://holyjs.ru/en/archive/2019%20Piter/talks/10000157-to-esm-is-human-module-systems-in-node-js/",
           "slides": "https://www.icloud.com/keynote/0FTx-eXLlxeo8JHfuWM3cY1FQ#To_ESM_is_human"
         }
       },
@@ -443,7 +544,9 @@
         "flag": "🇸🇬",
         "date": "2019-06",
         "links": {
-          "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing"
+          "meetup": "https://www.meetup.com/Singapore-JS/events/261294292/",
+          "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing",
+          "video": "https://www.youtube.com/watch?v=zQrD1e4vvWQ"
         }
       },
       {
@@ -453,7 +556,8 @@
         "flag": "🇸🇬",
         "date": "2019-06",
         "links": {
-          "conf": "https://www.meetup.com/Singapore-JS/events/261294292/"
+          "conf": "https://2019.jsconf.asia/",
+          "video": "https://www.youtube.com/watch?v=dcoWYgR7LA8"
         }
       },
       {
@@ -474,7 +578,9 @@
         "flag": "🇦🇲",
         "date": "2019-07",
         "links": {
-          "slides": "https://www.icloud.com/keynote/0FTx-eXLlxeo8JHfuWM3cY1FQ#To_ESM_is_human"
+          "meetup": "https://github.com/NodeJSArmenia/meetup-2",
+          "slides": "https://www.icloud.com/keynote/0FTx-eXLlxeo8JHfuWM3cY1FQ#To_ESM_is_human",
+          "video": "https://www.youtube.com/watch?v=bZ7JGnI6bS4"
         }
       },
       {
@@ -484,7 +590,8 @@
         "flag": "🇷🇸",
         "date": "2019-09",
         "links": {
-          "conf": "https://www.armada-js.com/"
+          "conf": "https://www.armada-js.com/speakers/2019/ujjwal-sharma",
+          "video": "https://www.youtube.com/watch?v=3ldXz-VmWu8"
         }
       },
       {
@@ -506,6 +613,17 @@
         "date": "2019-10",
         "links": {
           "conf": "https://kharkivjs.org/"
+        }
+      },
+      {
+        "title": "The battle of the event loops",
+        "event": "HolyJS",
+        "location": "Moscow, RU",
+        "flag": "🇷🇺",
+        "date": "2019-11",
+        "links": {
+          "conf": "https://holyjs.ru/en/archive/2019%20Moscow/talks/10001781-the-battle-of-the-event-loops/",
+          "slides": "https://squidex.jugru.team/api/assets/srm/6DqsijpIFGq2QorhLsC1EZ/the-battle-of-the-event-loops-copy-2.pdf"
         }
       }
     ]
@@ -531,8 +649,9 @@
         "flag": "🇷🇺",
         "date": "2018-11",
         "links": {
-          "conf": "https://holyjs.ru/archive/2018%20Moscow/talks/6g4xjkgsnciuakeawk24a6/",
-          "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing"
+          "conf": "https://holyjs.ru/en/archive/2018%20Moscow/talks/104483-state-of-crypto-in-node-js/",
+          "slides": "https://docs.google.com/presentation/d/16lufN_MUedOxT4fz4D4IkPcMymxfhq6xgxzYLYZYfbI/present?usp=sharing",
+          "video": "https://www.youtube.com/watch?v=8oWCX1dqZ-k"
         }
       }
     ]

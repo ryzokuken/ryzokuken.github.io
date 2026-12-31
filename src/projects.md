@@ -11,7 +11,7 @@ clause: 3
 <dl class="entries">
   <div class="entry">
     <dt><a href="https://tc39.es/">TC39</a></dt>
-    <dd>The committee that develops the JavaScript standard. I was a co-chair from <a href="https://github.com/tc39/notes/blob/HEAD/meetings/2022-01/jan-24.md#tc39-chairs-election">January 2022</a> to August 2026. With the other chairs, I <a href="https://github.com/tc39/how-we-work/blob/HEAD/management.md">ran its meetings</a>: planning the agenda, keeping the discussion moving and calling for consensus.</dd>
+    <dd>The committee that develops the JavaScript standard. I was a co-chair from <a href="https://github.com/tc39/notes/blob/HEAD/meetings/2022-01/jan-24.md#tc39-chairs-election">January 2022</a> to August 2026. With the other chairs, I <a href="https://github.com/tc39/how-we-work/blob/HEAD/management.md">ran its meetings</a>: planning the agenda, keeping the discussion moving and calling for consensus. In December 2026, I received <a href="https://ecma-international.org/news/ecma-recognition-award-honours-shu-yu-guo-and-ujjwal-sharma-for-their-contributions-and-services-to-ecma/">an Ecma recognition award</a> for my contributions.</dd>
   </div>
   <div class="entry">
     <dt><a href="https://github.com/tc39/ecma402">ECMA-402</a></dt>

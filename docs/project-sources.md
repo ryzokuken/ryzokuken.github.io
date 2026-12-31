@@ -7,6 +7,7 @@ Public evidence for each claim in `src/projects.md`. Gathered on 2026-12-30 from
 - Elected co-chair in [January 2022](https://github.com/tc39/notes/blob/HEAD/meetings/2022-01/jan-24.md#tc39-chairs-election), and again in [March 2023](https://github.com/tc39/notes/blob/HEAD/meetings/2023-03/mar-22.md#election-of-the-2023-chair-group) and [February 2025](https://github.com/tc39/notes/blob/HEAD/meetings/2025-02/february-18.md#tc39-chair-election).
 - Still in the chair group at the [July 2026 meeting](https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-20.md). The role ended in August 2026, by Ujjwal's own account; no public source found yet.
 - What the chairs do: https://github.com/tc39/how-we-work/blob/HEAD/management.md
+- Ecma recognition award, approved by the General Assembly on 8 December 2026: [announcement](https://ecma-international.org/news/ecma-recognition-award-honours-shu-yu-guo-and-ujjwal-sharma-for-their-contributions-and-services-to-ecma/) and [list of recipients](https://ecma-international.org/ecma-fellow-awards-and-ecma-recognition-awards/).
 
 ## ECMA-402
 

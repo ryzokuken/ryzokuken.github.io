@@ -154,6 +154,28 @@
           "conf": "https://www.react.brussels/talks/tc-39-panel-java-script-inside-out-how-your-favorite-programming-language-is-being-created",
           "video": "https://www.youtube.com/watch?v=Z8ymDfc0iAA"
         }
+      },
+      {
+        "title": "TC39 Demystified",
+        "event": "CityJS New Delhi",
+        "location": "New Delhi, IN",
+        "flag": "🇮🇳",
+        "date": "2023-09",
+        "links": {
+          "conf": "https://www.igalia.com/2023/08/31/September-Conference-News.html",
+          "slides": "https://ryzokuken.dev/slides/2023-09-tc39-cityjs/"
+        }
+      },
+      {
+        "title": "My journey in open-source communities",
+        "event": "OSDC",
+        "location": "Noida, IN",
+        "flag": "🇮🇳",
+        "date": "2023-10",
+        "links": {
+          "slides": "https://ryzokuken.dev/slides/2023-10-osdc.html",
+          "video": "https://www.youtube.com/watch?v=zwW64XtsxnE"
+        }
       }
     ]
   },
@@ -269,6 +291,7 @@
         "flag": "🌐",
         "date": "2021-03",
         "links": {
+          "slides": "https://ryzokuken.dev/slides/2021-03-ietf/",
           "video": "https://www.youtube.com/watch?v=8iOHKv_C2ms"
         }
       },
@@ -293,6 +316,29 @@
         "links": {
           "conf": "https://live.jsnation.com/",
           "video": "https://portal.gitnation.org/contents/how-to-outsmart-time-building-futuristic-javascript-apps-using-temporal"
+        }
+      },
+      {
+        "title": "TC39 Demystified (keynote)",
+        "event": "tc39_study",
+        "location": "Online",
+        "flag": "🇯🇵",
+        "date": "2021-07",
+        "links": {
+          "event": "https://web-study.connpass.com/event/213676/",
+          "slides": "https://ryzokuken.dev/slides/2021-07-tc39/"
+        }
+      },
+      {
+        "title": "Timestamp Extension Format for the Internet",
+        "event": "IETF 111",
+        "location": "Online",
+        "flag": "🌐",
+        "date": "2021-07",
+        "links": {
+          "event": "https://datatracker.ietf.org/meeting/111/session/sedate",
+          "slides": "https://ryzokuken.dev/slides/2021-07-ietf.html",
+          "video": "https://www.youtube.com/watch?v=p-lpfVRxprc"
         }
       },
       {

@@ -22,7 +22,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Set up pnpm and Node.js, install dependencies
-        uses: pnpm/setup@a0881977cd8ea73b1ed212236c99ca10dcc80cf4 # v3.1.1
+        uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           cache: true
           save-cache: false
@@ -33,7 +33,7 @@ jobs:
       - name: Validate and build
         run: pnpm validate
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ./_site
 

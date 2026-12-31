@@ -35,28 +35,6 @@ clause: 2
 </div>
 {%- endif %}
 
-<h2 id="recorded">Recorded talks</h2>
-
-<div class="table-wrap">
-<table class="talk-table">
-  <caption>Talks with a recording, newest first; each title opens the video</caption>
-  <thead>
-    <tr><th scope="col">Date</th><th scope="col">Talk</th><th scope="col">Place</th></tr>
-  </thead>
-  <tbody>
-{%- for talk in delivered_talks -%}
-{%- if talk.links.video %}
-    <tr>
-      <td class="cell-date">{{ talk.date | formatMonth }}</td>
-      <td><a class="talk-title" href="{{ talk.links.video }}">{{ talk.title }}</a> <span class="talk-event">{{ talk.event }}</span></td>
-      <td class="cell-place">{{ talk.flag }} {{ talk.location }}</td>
-    </tr>
-{%- endif -%}
-{%- endfor %}
-  </tbody>
-</table>
-</div>
-
 ## Past talks
 
 <nav class="year-jump" aria-label="Jump to year">

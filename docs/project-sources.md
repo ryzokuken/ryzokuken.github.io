@@ -81,7 +81,7 @@ Public evidence for each claim in `src/projects.md`. Gathered on 2026-12-30 from
 
 ## Electron
 
-- "Maintainer" is the term the project used, by Ujjwal's own account. Code search found no commits in `electron/electron`.
+- Maintainer until October 2019, when Ujjwal left the Upgrades Working Group: https://www.ryzokuken.dev/blog/new-beginnings/. Code search found no commits in `electron/electron`.
 - What the group does: https://github.com/electron/governance/tree/HEAD/wg-upgrades
 - Upgrades Working Group: [joined May 2019](https://github.com/electron/governance/commit/61023e7f5a8850a112cc54a211f8dd0c19292143), [left October 2019](https://github.com/electron/governance/commit/7cf1a95846b5fe305ae94ce44c2183e2e7cdf660)
 

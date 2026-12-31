@@ -24,6 +24,24 @@
     "date": "2023-12"
   },
   {
+    "title": "FOSS 101",
+    "show": "FOSS United",
+    "url": "https://www.youtube.com/watch?v=6KQuQOhAduY",
+    "date": "2024-01"
+  },
+  {
+    "title": "How JavaScript is Made, Building the Web, Bias, Inclusion, and Equality",
+    "show": "ConTejas Code",
+    "url": "https://tej.as/podcast/ep/ujjwal-sharma-how-javascript-is-made-building-the-web-tc39",
+    "date": "2024-04"
+  },
+  {
+    "title": "TC39 Episode 109: The Proposal Awakens",
+    "show": "Igalia Chats",
+    "url": "https://www.igalia.com/chats/tc39-109",
+    "date": "2025-08"
+  },
+  {
     "title": "TC39 and JavaScript Updates",
     "show": "Heavy Mornings with HolyJS",
     "url": "https://www.youtube.com/live/b10L_5NZjQk?si=AXsf1BV-P14PfXFc",
@@ -46,5 +64,17 @@
     "show": "Igalia Chats",
     "url": "https://www.igalia.com/chats/npmxyz",
     "date": "2026-04"
+  },
+  {
+    "title": "Three Standards Bodies Walk In to a Bar",
+    "show": "Igalia Chats",
+    "url": "https://www.igalia.com/chats/sdos",
+    "date": "2026-05"
+  },
+  {
+    "title": "The Adventure of Servo DevTools",
+    "show": "Igalia Chats",
+    "url": "https://www.igalia.com/chats/servo-devtools",
+    "date": "2026-07"
   }
 ]

@@ -625,6 +625,16 @@
           "conf": "https://holyjs.ru/en/archive/2019%20Moscow/talks/10001781-the-battle-of-the-event-loops/",
           "slides": "https://squidex.jugru.team/api/assets/srm/6DqsijpIFGq2QorhLsC1EZ/the-battle-of-the-event-loops-copy-2.pdf"
         }
+      },
+      {
+        "title": "TC39 Panel",
+        "event": "HolyJS",
+        "location": "Moscow, RU",
+        "flag": "🇷🇺",
+        "date": "2019-11",
+        "links": {
+          "conf": "https://holyjs.ru/en/archive/2019%20Moscow/"
+        }
       }
     ]
   },

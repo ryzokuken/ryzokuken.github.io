@@ -58,7 +58,8 @@ developer-advocate site could not truthfully make this claim.
   `flags: true`, and GoatCounter analytics.
 - CSS is one hand-written file (`src/css/main.css`), bundled and minified by LightningCSS.
 - Gates: `pnpm validate` (unit tests, build, markuplint, oxlint, oxfmt) runs from the git hooks
-  and CI and gates the deploy; linkinator runs weekly.
+  and CI and gates the deploy; CI reports what each pull request changes on the built site;
+  linkinator runs weekly.
 - Must work on every popular screen size and in both color schemes.
 - Emoji flags must render on Windows, which lacks native flag glyphs.
 
